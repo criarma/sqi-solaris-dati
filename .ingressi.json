@@ -1,0 +1,13 @@
+{
+"2026-12-02_gen12": {
+"alle": "2026-12-02T16:14:00+01:00",
+"completi": false,
+"corsa": "2026-12-02T12:00Z",
+"nota": "impronta T850 diversa dalla Single Runs della 2026-12-02T12:00Z in 3 tentativi ({\"confronti\": 390, \"uguali\": 107, \"diff_max\": 1.0}); impronta T850 diversa dalla Single Runs della 2026-12-02T12:00Z in 3 tentativi ({\"confronti\": 390, \"uguali\": 279, \"diff_max\": 0.6})",
+"recupero": null,
+"serate": [
+"2026-12-02",
+"2026-12-03"
+]
+}
+}
