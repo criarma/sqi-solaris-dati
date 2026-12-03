@@ -20,5 +20,15 @@
 "2026-12-03",
 "2026-12-04"
 ]
+},
+"2026-12-03_gen12": {
+"alle": "2026-12-03T14:56:00+01:00",
+"completi": false,
+"corsa": "2026-12-03T12:00Z",
+"nota": "impronta T850 diversa dalla Single Runs della 2026-12-03T12:00Z in 3 tentativi ({\"confronti\": 390, \"uguali\": 183, \"diff_max\": 0.5})",
+"recupero": null,
+"serate": [
+"2026-12-03"
+]
 }
 }
