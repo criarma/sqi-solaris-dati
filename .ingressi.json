@@ -30,5 +30,16 @@
 "serate": [
 "2026-12-03"
 ]
+},
+"2026-12-04_gen06": {
+"alle": "2026-12-04T08:56:00+01:00",
+"completi": false,
+"corsa": "2026-12-04T06:00Z",
+"nota": "impronta T850 diversa dalla Single Runs della 2026-12-04T06:00Z in 3 tentativi ({\"confronti\": 390, \"uguali\": 101, \"mancanti\": 0, \"diff_max\": 0.7, \"diff_media\": 0.1367, \"p50\": 0.1, \"p90\": 0.3, \"p99\": 0.5, \"classi\": {\"0\": 101, \"<=0.1\": 146, \"<=0.2\": 73, \"<=0.3\": 49, \"<=0.6\": 20, \"<=1.0\": 1, \">1.0\": 0}})",
+"recupero": null,
+"serate": [
+"2026-12-04",
+"2026-12-05"
+]
 }
 }
